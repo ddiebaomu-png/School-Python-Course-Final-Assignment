@@ -1,0 +1,4 @@
+# 远山 · 国内旅行指南（纯 Python 单文件版）依赖
+# 只有 Flask 一个第三方包；数据库用标准库 sqlite3，CSV 用标准库 csv，无需额外安装。
+# 安装：pip install -r requirements.txt
+Flask>=3.0,<4.0

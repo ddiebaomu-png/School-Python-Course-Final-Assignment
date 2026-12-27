@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>远山 · 国内旅行指南</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23B0522C'/%3E%3Cpath d='M6 20c4-3 8-3 12 0s6 1 8-1' stroke='%23F6F4F0' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark"></span>
+      <span class="brand-name">远山</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#destinations"><span>目的地</span></a>
+      <a href="#feature"><span>本周攻略</span></a>
+      <a href="#gallery"><span>名胜</span></a>
+      <a href="#booking"><span>预约</span></a>
+      <a href="#seasons"><span>时节</span></a>
+      <a href="#notes"><span>锦囊</span></a>
+    </nav>
+    <span class="nav-tag">十二月 · 冬</span>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <img class="hero-img" id="heroImg" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfMsbvVBMoxzbwx4yi3cBjWhntd" alt="漓江晨雾中的竹筏与喀斯特山峰">
+  <div class="hero-veil"></div>
+  <div class="hero-content wrap">
+    <p class="kicker">国内旅行指南 · 冬季刊</p>
+    <h1>把假期，<br>交给<em>一条江</em>。</h1>
+    <p class="hero-sub">六座适合慢走的城市，十八处值得专程一去的风景。不赶行程，只挑对的时间去对的地方——这是我们做这份指南的全部原则。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#destinations"><span>探索目的地</span><span>→</span></a>
+      <a class="btn btn-ghost" href="#feature"><span>看本周攻略</span></a>
+    </div>
+    <div class="hero-foot">
+      <span class="credit">封面 · 漓江晨雾　摄影 / 图库授权</span>
+      <span class="scroll-cue"><span class="bar"></span><span>向下滑动</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 宣言 ===== -->
+<section class="statement">
+  <div class="wrap">
+    <p class="statement-text reveal">比起打卡清单，我们更愿意把一个地方<b>走慢一点</b>：在一间茶馆里坐到天黑，为一场雾等上两个钟头，把地图上的一条小路走完。</p>
+    <div class="stats reveal">
+      <div class="stat"><span class="stat-num">18</span><span class="stat-label">全国地标</span></div>
+      <div class="stat"><span class="stat-num">6</span><span class="stat-label">精选目的地</span></div>
+      <div class="stat"><span class="stat-num">12</span><span class="stat-label">逐月推荐</span></div>
+      <div class="stat"><span class="stat-num">0</span><span class="stat-label">必须打卡的地方</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 目的地 ===== -->
+<section class="section" id="destinations">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-left reveal">
+        <p class="sec-label">Destinations</p>
+        <h2 class="sec-title">六个地方，<br>够走一整个冬天。</h2>
+        <p class="sec-desc">按地域筛选，看看这个季节哪里最值得去。每张卡片都标了建议停留天数和最佳月份。</p>
+      </div>
+      <div class="chips reveal" id="chips">
+        <button class="chip active" data-region="all"><span>全部</span></button>
+        <button class="chip" data-region="西南"><span>西南</span></button>
+        <button class="chip" data-region="西北"><span>西北</span></button>
+        <button class="chip" data-region="江南"><span>江南</span></button>
+        <button class="chip" data-region="东南"><span>东南</span></button>
+      </div>
+    </div>
+
+    <div class="grid-dest" id="destGrid">
+      <!-- 大理 -->
+      <a class="card reveal" data-region="西南" href="#feature">
+        <div class="card-media">
+          <span class="badge">11 — 4 月最佳</span>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XndjbxBPmoR0U9xR1g0c61tjnid" alt="洱海日出，远处的苍山雪线与湖面波光">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span class="card-name">大理</span><span class="card-region">云南 · 西南</span></div>
+          <p class="card-line">环湖一圈，把日子过成慢速。日出在龙龛，稻田在喜洲。</p>
+          <div class="card-meta"><span><i class="dot"></i>建议 3–5 天</span><span>海拔 1970 米</span></div>
+        </div>
+      </a>
+      <!-- 成都 -->
+      <a class="card reveal" data-region="西南" href="#destinations">
+        <div class="card-media">
+          <span class="badge">全年 · 春秋最舒服</span>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E4Zhb1agroBL2Kxr85ac8sqCnHg" alt="成都老街茶馆里的竹椅与盖碗茶">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span class="card-name">成都</span><span class="card-region">四川 · 西南</span></div>
+          <p class="card-line">在茶馆里坐一下午，不算浪费时间。竹椅、盖碗、耳边的麻将声。</p>
+          <div class="card-meta"><span><i class="dot"></i>建议 2–3 天</span><span>慢生活指数 高</span></div>
+        </div>
+      </a>
+      <!-- 敦煌 -->
+      <a class="card reveal" data-region="西北" href="#destinations">
+        <div class="card-media">
+          <span class="badge">9 — 10 月最佳</span>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Inw3bHAE5oQajmxpU8ccvwINnrf" alt="夕阳下的鸣沙山与月牙泉">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span class="card-name">敦煌</span><span class="card-region">甘肃 · 西北</span></div>
+          <p class="card-line">沙丘与石窟，一千年的颜色。日落前一小时爬上鸣沙山。</p>
+          <div class="card-meta"><span><i class="dot"></i>建议 2–3 天</span><span>昼夜温差大</span></div>
+        </div>
+      </a>
+      <!-- 杭州 -->
+      <a class="card reveal" data-region="江南" href="#destinations">
+        <div class="card-media">
+          <span class="badge">3 — 4 月最佳</span>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VU0KbVB3Soq5jWxKXsTcF20Ansd" alt="西湖断桥与湖面倒影">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span class="card-name">杭州</span><span class="card-region">浙江 · 江南</span></div>
+          <p class="card-line">绕湖走一段，等一场雾散。最好的西湖，在早上七点之前。</p>
+          <div class="card-meta"><span><i class="dot"></i>建议 1–2 天</span><span>环湖 15 公里</span></div>
+        </div>
+      </a>
+      <!-- 喀什 -->
+      <a class="card reveal" data-region="西北" href="#destinations">
+        <div class="card-media">
+          <span class="badge">5–6 / 9–10 月</span>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KKD4b4rDUoNNG1xAt2ecBd0PnVb" alt="喀什古城被阳光照亮的土墙巷子">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span class="card-name">喀什</span><span class="card-region">新疆 · 西北</span></div>
+          <p class="card-line">老城的巷子，越走越暖。下午五点的斜阳会把土墙染成金色。</p>
+          <div class="card-meta"><span><i class="dot"></i>建议 4–5 天</span><span>与内地差 2 小时</span></div>
+        </div>
+      </a>
+      <!-- 厦门 -->
+      <a class="card reveal" data-region="东南" href="#destinations">
+        <div class="card-media">
+          <span class="badge">10 — 12 月最佳</span>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UgVhbt4kUosDpPxtooUcq417ngc" alt="鼓浪屿老别墅之间的窄巷">
+        </div>
+        <div class="card-body">
+          <div class="card-top"><span class="card-name">厦门</span><span class="card-region">福建 · 东南</span></div>
+          <p class="card-line">海风、老别墅、一条很慢的街。冬天来这里，刚好穿一件外套。</p>
+          <div class="card-meta"><span><i class="dot"></i>建议 2 天</span><span>冬季均温 15℃</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 本周攻略 ===== -->
+<section class="section" id="feature" style="padding-top:0;">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-left reveal">
+        <p class="sec-label">This Week</p>
+        <h2 class="sec-title">大理：环湖三天，<br>把闹钟关掉。</h2>
+      </div>
+      <div class="reveal" style="font-size:12.5px;color:var(--sub);letter-spacing:.06em;max-width:280px;line-height:1.8;">
+        <span>本周更新 · 2026 年 12 月</span><br>
+        <span>作者实地走过 4 次，行程按冬季日光时间调整</span>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div class="feature-top">
+        <div class="feature-media">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PpbtbBie8ofUEAxASsLcGgCznQg" alt="喜洲古镇的稻田与白族民居，午后光线">
+          <span class="cap">喜洲古镇 · 稻田　16:40</span>
+        </div>
+        <div class="feature-body">
+          <p class="f-tag">三日行程 / 冬季版</p>
+          <h3 class="f-title">一条不会催你的环湖线</h3>
+          <p class="f-desc">洱海西岸看日出，东岸看日落。三天刚好，不必赶路；把时间留给稻田、菜市场和一杯晒着太阳的咖啡。</p>
+          <div class="f-facts">
+            <span class="fact"><b>3 天</b>建议停留</span>
+            <span class="fact"><b>5 — 17℃</b>十二月气温</span>
+            <span class="fact"><b>130 km</b>环湖一圈</span>
+            <span class="fact"><b>¥600 — 900</b>人均每天</span>
+          </div>
+          <div class="tabs" id="tabs">
+            <button class="tab active" data-panel="p1"><span>怎么走</span></button>
+            <button class="tab" data-panel="p2"><span>吃什么</span></button>
+            <button class="tab" data-panel="p3"><span>住哪里</span></button>
+            <button class="tab" data-panel="p4"><span>别踩坑</span></button>
+          </div>
+
+          <div class="panel open" id="p1">
+            <div class="panel-list">
+              <div class="pline"><span class="pline-idx">D1</span><span class="pline-title">龙龛 → 才村</span><span class="pline-text">六点半到龙龛码头等日出，之后沿生态廊道走到才村，全程 6 公里，平路。</span></div>
+              <div class="pline"><span class="pline-idx">D2</span><span class="pline-title">喜洲 → 双廊</span><span class="pline-text">上午在喜洲看稻田与转角楼，午后骑到双廊，东岸的日落大约在六点。</span></div>
+              <div class="pline"><span class="pline-idx">D3</span><span class="pline-title">苍山 → 古城</span><span class="pline-text">感通索道上山，走一段玉带云游路；下山后回古城，菜市场比商业街好逛得多。</span></div>
+            </div>
+          </div>
+          <div class="panel" id="p2">
+            <div class="panel-list">
+              <div class="pline"><span class="pline-idx">01</span><span class="pline-title">酸辣鱼</span><span class="pline-text">洱海边的白族馆子，酸木瓜打底，一人份足够。人均 50—70 元。</span></div>
+              <div class="pline"><span class="pline-idx">02</span><span class="pline-title">喜洲粑粑</span><span class="pline-text">甜的玫瑰糖、咸的葱油，出炉趁热吃，五块钱一个。</span></div>
+              <div class="pline"><span class="pline-idx">03</span><span class="pline-title">乳扇 / 米线</span><span class="pline-text">乳扇烤过撒白糖，第一次吃建议先来半份；早晚一碗小锅米线。</span></div>
+            </div>
+          </div>
+          <div class="panel" id="p3">
+            <div class="panel-list">
+              <div class="pline"><span class="pline-idx">A</span><span class="pline-title">才村 / 龙龛</span><span class="pline-text">推窗就是湖，看日出不用出门。冬季淡季 300—500 元能住到不错的院子。</span></div>
+              <div class="pline"><span class="pline-idx">B</span><span class="pline-title">双廊</span><span class="pline-text">东岸海景房集中，日落直接落到水面，但晚间偏安静。</span></div>
+              <div class="pline"><span class="pline-idx">C</span><span class="pline-title">古城内</span><span class="pline-text">吃饭购物最方便，去湖边需要 15 分钟车程，适合第一天落脚。</span></div>
+            </div>
+          </div>
+          <div class="panel" id="p4">
+            <div class="panel-list">
+              <div class="pline"><span class="pline-idx">01</span><span class="pline-title">温差</span><span class="pline-text">白天 15℃、夜里接近 0℃。一件薄羽绒或厚外套是必需品。</span></div>
+              <div class="pline"><span class="pline-idx">02</span><span class="pline-title">环湖工具</span><span class="pline-text">电动车约 80—120 元/天，够跑单程；全程环湖建议租车，不要指望一天骑完。</span></div>
+              <div class="pline"><span class="pline-idx">03</span><span class="pline-title">门票</span><span class="pline-text">洱海生态廊道免费，苍山索道需现场或线上预约；旺季务必提前一天。</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 全国名胜 ===== -->
+<section class="section" id="gallery" style="padding-top:0;">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-left reveal">
+        <p class="sec-label">Nationwide · Dataset</p>
+        <h2 class="sec-title">从北到南，<br>先看一遍地图。</h2>
+        <p class="sec-desc">18 处国内最有辨识度的地标。每处都配了一份档案：位置、类型、门票、开放时间、世界遗产身份与一段真实的背景介绍；点开图片能看到，也可以切到数据表整体比较；想找某一处，直接用上面的搜索框。</p>
+      </div>
+      <div class="gal-tools reveal">
+        <div class="gal-search" id="galSearchWrap">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.4" cy="8.4" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="M12.8 12.8 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="galSearch" type="search" placeholder="搜景点、所在地或关键词：长城 / 世界遗产 / 油菜花" autocomplete="off" aria-label="搜索景点">
+          <button class="gal-clear" id="galClear" aria-label="清除搜索">×</button>
+        </div>
+        <div class="chips" id="galChips">
+          <button class="chip active" data-region="all"><span>全部</span></button>
+          <button class="chip" data-region="华北"><span>华北</span></button>
+          <button class="chip" data-region="华东"><span>华东</span></button>
+          <button class="chip" data-region="华中"><span>华中</span></button>
+          <button class="chip" data-region="华南"><span>华南</span></button>
+          <button class="chip" data-region="西南"><span>西南</span></button>
+          <button class="chip" data-region="西北"><span>西北</span></button>
+        </div>
+        <div class="gal-views" role="tablist" aria-label="图集视图">
+          <button class="gal-view active" data-view="grid" role="tab">图集</button>
+          <button class="gal-view" data-view="data" role="tab">数据表</button>
+          <button class="gal-view" data-view="compare" role="tab">对比</button>
+          <button class="gal-view" data-view="map" role="tab">地图</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="gal-status">
+      <span id="galStatus">{{ total }} 处地标 · 点击任意一张查看档案</span>
+      <span>门票 / 时间 · 2025—2026 官方公告</span>
+    </div>
+
+    <div class="gal-empty" id="galEmpty">
+      <p>没有匹配的景点。</p>
+      <span>换个词试试：故宫、长城、世界遗产、油菜花、预约、沙漠。</span>
+    </div>
+
+    <div class="gal-grid" id="galGrid">
+{% for s in spots %}
+      <button class="tile reveal" data-region="{{ s.region }}" data-name="{{ s.name }}" data-loc="{{ s.loc }}" data-full="{{ s.img }}">
+        <span class="tile-media">
+          <span class="tile-region">{{ s.region }}</span>
+          <img src="{{ s.img }}" alt="{{ s.alt }}">
+          <span class="tile-zoom">档案</span>
+        </span>
+        <span class="tile-cap"><span class="tile-name">{{ s.name }}</span><span class="tile-loc">{{ s.loc }}</span></span>
+      </button>
+      {% endfor %}
+    </div>
+
+    <!-- 数据表视图：与上方图集同源 -->
+    <div class="gal-data" id="galData">
+      <div class="data-meta">
+        <div><span><b id="dataCount">{{ total }}</b> 条记录 · 门票与开放时间取自景区官网、地方政府公告（2025—2026）· 更新于 2026 年 12 月</span></div>
+        <button class="data-export" id="dataExport">导出 CSV</button>
+      </div>
+      <div class="data-wrap">
+        <table class="data" id="dataTable">
+          <thead>
+            <tr>
+              <th class="plain">#</th>
+              <th class="sortable" data-sort="name">景点 / 所在地</th>
+              <th class="sortable" data-sort="type">类型</th>
+              <th class="sortable" data-sort="region">分区</th>
+              <th class="sortable" data-sort="priceNum">门票</th>
+              <th class="plain">开放时间</th>
+              <th class="sortable" data-sort="best">最佳季节</th>
+              <th class="sortable" data-sort="whc">世界遗产</th>
+            </tr>
+          </thead>
+          <tbody id="dataBody"></tbody>
+        </table>
+      </div>
+      <p class="data-note">门票一列取各景区公布的成人散客价，索道、观光车、演出等可选项目在"档案"里单列。旺季淡季划分与预约规则各地不同，出发前请再看一眼官方当日公告。</p>
+    </div>
+
+    <!-- 对比视图 -->
+    <div class="gal-compare" id="galCompare">
+      <div class="cmp-head">
+        <div class="cmp-pick">
+          <span>景点 A</span>
+          <select id="cmpA" aria-label="选择对比景点 A"></select>
+        </div>
+        <div class="cmp-vs">VS</div>
+        <div class="cmp-pick">
+          <span>景点 B</span>
+          <select id="cmpB" aria-label="选择对比景点 B"></select>
+        </div>
+      </div>
+      <div id="cmpBody"></div>
+    </div>
+
+    <!-- 地图视图：按经纬度落点的抽象分布图，不引用任何第三方底图 -->
+    <div class="gal-map" id="galMap">
+      <span class="map-note"><span class="note-wide">经纬度示意 · 非精确边界</span><span class="note-tight">经纬度示意 · 下方可逐处点开</span></span>
+      <div class="gp-wrap"><svg class="gp" id="gpSvg" viewBox="0 0 900 520" role="img" aria-label="18 处景点在全国的分布示意"></svg></div>
+      <div class="map-legend" id="mapLegend"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 预约与闭馆 ===== -->
+<section class="section" id="booking">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-left reveal">
+        <p class="sec-label">Before you book</p>
+        <h2 class="sec-title">这七处，<br>先约再出发。</h2>
+        <p class="sec-desc">国内最常被「约不到」的几处，规则各不相同：有的提前七天晚上八点放票，有的只认实名分时，有的现场根本不卖。下面把放票时间、渠道和闭馆日摊开写，链接都是官方入口。</p>
+      </div>
+      <div class="book-meta reveal">
+        <span>七处 · 三列</span>
+        <span>放票渠道 / 闭馆与限流 / 官方入口</span>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="book-head">
+        <span>景点 / 所在地</span><span>怎么约</span><span>要留意</span>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">故宫<em>北京 · 东城</em></div>
+        <div class="book-how">提前 7 日 20:00 在「故宫博物院」小程序放量，分上下午时段。</div>
+        <div class="book-warn">周一闭馆；当日限流 4 万人，售完即止。 <a class="book-link" href="https://www.dpm.org.cn/" target="_blank" rel="noopener">官网 ↗</a></div>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">布达拉宫<em>西藏 · 拉萨</em></div>
+        <div class="book-how">只能走「布达拉宫票务预订系统」小程序，提前 10 天实名预约，不售当日票。</div>
+        <div class="book-warn">周一闭馆；按预约时段放行，迟到作废；宫内禁止拍照。 <a class="book-link" href="https://www.potalapalace.cn/" target="_blank" rel="noopener">官网 ↗</a></div>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">莫高窟<em>甘肃 · 敦煌</em></div>
+        <div class="book-how">「莫高窟参观预约网」提前约 30 天；常规票含两场数字电影与 8 个实体洞窟。</div>
+        <div class="book-warn">旺季常售罄；应急票只走 4 个窟、不含数字电影，是最后备选。 <a class="book-link" href="https://www.dha.ac.cn/skxl/mgk.htm" target="_blank" rel="noopener">研究院 ↗</a></div>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">九寨沟<em>四川 · 阿坝</em></div>
+        <div class="book-how">「九寨沟」公众号或阿坝旅游网提前预约；门票与观光车票当日有效。</div>
+        <div class="book-warn">旺季日限 4.1 万人；14:00 停止入园。 <a class="book-link" href="https://www.jzg.gov.cn/" target="_blank" rel="noopener">管理局 ↗</a></div>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">黄山<em>安徽 · 黄山</em></div>
+        <div class="book-how">实名分时预约，只在「黄山旅游官方平台」小程序售票，现场不卖。</div>
+        <div class="book-warn">15:00 后徒步登山检票口只出不进；索道单程 80—100 元另计。 <a class="book-link" href="https://hsgwh.huangshan.gov.cn/" target="_blank" rel="noopener">管委会 ↗</a></div>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">玉龙雪山<em>云南 · 丽江</em></div>
+        <div class="book-how">索道票提前 7 天 20:00 在「丽江旅游集团」放票；进山费与索道票分开买。</div>
+        <div class="book-warn">索道分时段预约，大索道上到 4506 米，慢走别跑。 <a class="book-link" href="https://www.lijiangtour.com/" target="_blank" rel="noopener">景区 ↗</a></div>
+      </div>
+      <div class="book-row reveal">
+        <div class="book-name">张家界<em>湖南 · 武陵源</em></div>
+        <div class="book-how">首次入园刷身份证＋人脸；再次入园要在「张家界旅游小助手」重新预约。</div>
+        <div class="book-warn">门票 4 日有效；环保车刚需，236 元景车联票比单门票实用。 <a class="book-link" href="https://www.hunantoday.cn/news/xhn/202609/33874489.html" target="_blank" rel="noopener">管理局 ↗</a></div>
+      </div>
+    </div>
+
+    <div class="fineprint">
+      <div><b>门票口径</b>取成人散客全票价，不含索道、观光车、演出与讲解；淡旺季、联票与优惠政策以景区当期公告为准。</div>
+      <div><b>时间口径</b>2025—2026 年公开公告整理，本站更新于 2026 年 12 月；临时闭园与限流会随天气、客流调整，出发前一天再确认一次。</div>
+      <div><b>图片与出处</b>配图为图库授权图片，仅作示意；每处数据来源都记在档案底部，可点开官网原文核对。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 时节 ===== -->
+<section class="section" id="seasons" style="padding-top:0;">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-left reveal">
+        <p class="sec-label">When to go</p>
+        <h2 class="sec-title">什么时候，<br>去哪里。</h2>
+        <p class="sec-desc">国内旅行最大的变量是气候。点开任意一个月，看看它最适合去的三座城市。</p>
+      </div>
+      <div class="reveal" style="font-size:12.5px;color:var(--sub);letter-spacing:.06em;">
+        <span>当前 · 十二月</span>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="month-bar" id="monthBar"></div>
+      <div class="season-panel">
+        <div class="season-lead">
+          <span class="s-month" id="seasonMonth">十二月</span>
+          <span class="s-weather" id="seasonWeather">北方已入深冬，南方刚好是最舒服的季节。</span>
+        </div>
+        <div class="season-list" id="seasonList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 锦囊 ===== -->
+<section class="section" id="notes" style="padding-top:0;">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-left reveal">
+        <p class="sec-label">Field notes</p>
+        <h2 class="sec-title">出发前的三条土办法。</h2>
+      </div>
+    </div>
+    <div class="notes">
+      <div class="note reveal">
+        <span class="note-num">01 / 订之前</span>
+        <h3 class="note-title">先看季节，再看价格</h3>
+        <ul>
+          <li><span>同一个地方，错开两周，体验可能差很多。先查最佳月份，再比价。</span></li>
+          <li><span>淡季的机酒常比旺季便宜一半，人也少一半。</span></li>
+          <li><span>节假日前后各留一天，路上会轻松很多。</span></li>
+        </ul>
+      </div>
+      <div class="note reveal">
+        <span class="note-num">02 / 到了之后</span>
+        <h3 class="note-title">把路线留一半空白</h3>
+        <ul>
+          <li><span>每天只安排两件确定的事，其余时间交给当地人的推荐。</span></li>
+          <li><span>早市、菜市场、老茶馆，通常比景区更能记住一个城市。</span></li>
+          <li><span>日落前一小时是拍照最好的光，别把它花在赶路上。</span></li>
+        </ul>
+      </div>
+      <div class="note reveal">
+        <span class="note-num">03 / 花钱的地方</span>
+        <h3 class="note-title">该花的别省</h3>
+        <ul>
+          <li><span>住得离核心区近一点，省下的是每天两小时通勤。</span></li>
+          <li><span>热门博物馆、索道、景区门票提前一天线上预约。</span></li>
+          <li><span>低碳出行：能坐高铁就不飞，短途高铁往往更省时间（含往返机场）。</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <div class="f-brand">远山</div>
+        <p class="f-slogan">国内旅行指南 · 慢一点，走远一点。</p>
+      </div>
+      <div class="f-cols">
+        <div class="f-col">
+          <span class="fc-label">浏览</span>
+          <a href="#destinations"><span>目的地</span></a>
+          <a href="#feature"><span>本周攻略</span></a>
+          <a href="#gallery"><span>全国名胜</span></a>
+          <a href="#gallery"><span>景点数据集</span></a>
+          <a href="#booking"><span>预约与闭馆</span></a>
+          <a href="#seasons"><span>逐月推荐</span></a>
+        </div>
+        <div class="f-col">
+          <span class="fc-label">分区</span>
+          <a href="#destinations"><span>西南</span></a>
+          <a href="#destinations"><span>西北</span></a>
+          <a href="#destinations"><span>江南</span></a>
+        </div>
+        <div class="f-col">
+          <span class="fc-label">关于</span>
+          <a href="#notes"><span>实用锦囊</span></a>
+          <a href="#top"><span>回到顶部</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>行程与气温为编辑整理；各处门票、开放时间取自景区官网与地方政府 2025—2026 年公告，出行前请以官方当日公告为准。配图来自公开图库，仅作示意。</span>
+      <span>© 2026 远山指南 · 实时天气与日出日落由 Open-Meteo 提供</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 我的清单：悬浮按钮 / 抽屉 -->
+<button class="list-fab" id="listFab" aria-label="打开我的清单">我的清单 <b id="listCount">0</b></button>
+<div class="drawer-veil" id="drawerVeil"></div>
+<aside class="drawer" id="drawer" aria-label="我的清单">
+  <div class="dr-head">
+    <div>
+      <div class="dr-title">我的清单</div>
+      <div class="dr-sub">选了 <span id="drCount">0</span> 处 · 只在你这台设备上保存</div>
+    </div>
+    <button class="dr-close" id="drClose" aria-label="关闭">×</button>
+  </div>
+  <div class="dr-list" id="drList"></div>
+  <div class="dr-foot">
+    <div class="dr-people">
+      <span>同行人数</span>
+      <button id="drMinus" aria-label="减少">−</button>
+      <span class="pval" id="drPeople">2</span>
+      <button id="drPlus" aria-label="增加">＋</button>
+      <span>人</span>
+    </div>
+    <div class="dr-sum"><span>门票合计</span><b id="drTotal">¥0</b></div>
+    <p class="dr-note" id="drNote">按成人全票价估算，不含索道、景区交通、演出、住宿与往返路费。</p>
+    <div class="dr-actions">
+      <button class="dr-btn primary" id="drExport">导出行程单</button>
+      <button class="dr-btn" id="drClear">清空</button>
+    </div>
+  </div>
+</aside>
+
+<!-- 景点档案层 -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet-card">
+    <button class="sheet-close" id="sheetClose" aria-label="关闭">×</button>
+    <div class="sheet-media">
+      <span class="sheet-badge" id="sheetRegion"></span>
+      <img id="sheetImg" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M4Odba5QQo8QuHxoTwMcyeVtnzb" alt="故宫">
+    </div>
+    <div class="sheet-body" id="sheetBody">
+      <p class="sheet-kicker" id="sheetKicker">Landmark File</p>
+      <h3 class="sheet-title" id="sheetTitle"></h3>
+      <p class="sheet-loc" id="sheetLoc"></p>
+      <div class="sheet-tags" id="sheetTags"></div>
+      <p class="sheet-intro" id="sheetIntro"></p>
+      <div class="sheet-actions">
+        <button class="sheet-add" id="sheetAdd">＋ 加入我的清单</button>
+        <button class="sheet-add" id="sheetCopy">复制要点</button>
+        <span class="sheet-hint">← → 换一处 · Esc 关闭</span>
+      </div>
+      <div class="sheet-live idle" id="sheetLive" aria-live="polite">
+        <span class="dot"></span><span>实时数据：打开档案后按坐标获取当日天气。</span>
+      </div>
+      <div class="sheet-facts" id="sheetFacts"></div>
+      <div class="sheet-tips">
+        <span class="st-label">出发前先记住</span>
+        <ul id="sheetTips"></ul>
+      </div>
+      <p class="sheet-src" id="sheetSrc"></p>
+      <div class="sheet-nav">
+        <button id="sheetPrev">← 上一处</button>
+        <button id="sheetNext">下一处 →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部"><span>↑</span></button>
+
+
+<!-- 服务端注入的数据库结果：首屏直接渲染，之后搜索走 /api/spots -->
+<script>window.YUANSHAN_SPOTS = {{ spots_json|safe }};</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
